@@ -1,0 +1,7 @@
+app_name = "OldApp"
+
+[server]
+port = 9090
+
+[database]
+url = "jdbc:mysql://old-host/db"
